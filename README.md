@@ -15,7 +15,7 @@ A practical starter resource for organizing your funding documents and improving
 Buy for $29
 Contact DABINC
 Call: (202) 733-9549
-Text: (240) 978-0968
+Text: (240) 978-0968 
 dabinc@gmx.com
 © 2026 DABINC. All rights reserved.
 
